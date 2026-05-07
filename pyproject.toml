@@ -1,0 +1,27 @@
+[build-system]
+requires = ["maturin>=1.7,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "priors"
+version = "0.1.0"
+description = "Priors for prior-fitted networks"
+authors = [{ name = "Lennart Carstens-Behrens", email = "lennart@fediway.com" }]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Topic :: Scientific/Engineering",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.urls]
+Repository = "https://github.com/cbl/priors"
+
+[tool.maturin]
+manifest-path = "crates/priors-py/Cargo.toml"
+module-name = "priors._priors"
+python-source = "python"
+features = ["pyo3/extension-module"]

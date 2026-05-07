@@ -1,0 +1,16 @@
+/target
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Python / maturin
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dylib
+.venv/
+dist/
+build/
+wheels/
+*.egg-info/

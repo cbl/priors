@@ -1,0 +1,17 @@
+[package]
+name = "priors-py"
+description = "Python bindings for priors"
+publish = false
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "_priors"
+crate-type = ["cdylib"]
+
+[dependencies]
+priors = { path = "../priors", version = "0.1.0" }
+pyo3 = { version = "0.28", features = ["extension-module"] }
